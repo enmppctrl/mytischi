@@ -7,7 +7,7 @@
   <title>Памятка для ССК — Мытищи — 27.11.2026</title>
   <style>
 :root{--ink:#142b3d;--muted:#5c7182;--blue:#174b6c;--blue2:#236d8a;--paper:#f4f7f9;--line:#d7e0e6;--mint:#e8f4f1;--amber:#fff2d8;--red:#9d3030;--redbg:#fff0ef;--card:#fff;--shadow:0 8px 28px rgba(20,43,61,.08)}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.48 Arial,Helvetica,sans-serif;padding-top:91px}
+*{box-sizing:border-box}html{scroll-behavior:auto}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.48 Arial,Helvetica,sans-serif;padding-top:91px}
 .topbar{position:fixed;inset:0 0 auto;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);box-shadow:0 3px 16px rgba(20,43,61,.11);border-bottom:1px solid var(--line)}
 .topline{max-width:1180px;margin:auto;padding:10px 18px 6px;display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{font-size:14px;font-weight:800;letter-spacing:.06em;color:var(--blue);text-transform:uppercase}.brand small{font-size:12px;color:var(--muted);font-weight:600;letter-spacing:0;text-transform:none;margin-left:8px}
 .tabs{max-width:1180px;margin:auto;padding:0 18px 9px;display:flex;gap:8px}.tab-button{border:1px solid var(--line);background:#f7fafb;color:var(--blue);font-weight:750;padding:9px 16px;border-radius:12px 12px 0 0;cursor:pointer;font-size:14px}.tab-button.active{background:var(--blue);color:white;border-color:var(--blue)}
@@ -43,7 +43,67 @@ main{max-width:1180px;margin:0 auto;padding:18px}.tab-panel{min-height:70vh}.hid
   .issue-intro{padding:8px 10px;font-size:9pt;margin-bottom:7px}.issue-category{margin:6px 0;border-radius:5px;break-inside:auto}.issue-category>summary{padding:6px 8px;background:#e9f0f4;font-size:10pt;break-after:avoid}.issue-category>summary:after{display:none}.issue-table{display:table!important;width:100%;table-layout:fixed}.issue-table thead{display:table-header-group!important}.issue-table tbody{display:table-row-group!important}.issue-table tr{display:table-row!important;break-inside:avoid}.issue-table th,.issue-table td{display:table-cell!important;padding:4px 5px;font-size:8pt;line-height:1.25}.issue-table th{position:static}.issue-table td:before{display:none!important}.issue-table th:nth-child(1){width:22%}.issue-table th:nth-child(2){width:8%}.issue-table th:nth-child(3){width:70%}.issue-id{font-size:8pt;padding:2px 4px}
   .issue-category:not([open])>.issue-table{display:table!important}
 }
-</style>
+
+/* Карта нарушений: быстрые переходы и компактные подписи для фотографий. */
+.issue-anchor-wrap{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+.issue-jump{display:inline-flex;align-items:center;padding:8px 11px;border:1px solid #c8d8e1;border-radius:10px;background:#fff;color:#174b6c;text-decoration:none;font-size:13px;font-weight:800;box-shadow:0 2px 7px rgba(20,43,61,.05)}
+.issue-jump:hover,.issue-jump:focus{background:#e7f1f5;border-color:#85aabd}
+.issue-sticky{position:sticky;top:89px;z-index:12;padding:10px 0 9px;margin:0 0 10px;background:rgba(244,247,249,.97);backdrop-filter:blur(9px);border-bottom:1px solid #d7e0e6}
+.issue-sticky .toolbar{margin:0 0 6px}
+.issue-number-note{margin:0;color:#334f63;font-size:13px;font-weight:750}
+.issue-group{scroll-margin-top:184px;margin:15px 0 20px}
+.issue-group-heading{margin:0;padding:9px 12px;border-radius:11px 11px 0 0;background:#e9f0f4;color:#1e4560;font-size:18px}
+.issue-items{overflow:hidden;border:1px solid #d7e0e6;border-top:0;border-radius:0 0 12px 12px;background:white}
+.issue-item{padding:12px 14px;border-top:1px solid #e2e9ed;background:white;break-inside:avoid}
+.issue-item:first-child{border-top:0}
+.issue-line{display:flex;align-items:baseline;gap:8px;min-height:24px;color:#173d57;font-size:16px;line-height:1.25}
+.issue-name{font-weight:850}
+.issue-line .issue-id{font-size:14px;padding:2px 7px}
+.issue-description{margin-top:4px;color:#263e4e;font-size:14px;line-height:1.42;white-space:pre-line}
+@media(max-width:720px){
+  .issue-anchor-wrap{gap:6px;margin-bottom:9px}
+  .issue-jump{padding:7px 9px;font-size:12px}
+  .issue-sticky{top:84px;padding:8px 0 8px}
+  .issue-sticky .toolbar{gap:7px;margin-bottom:5px}
+  .issue-number-note{font-size:12px;line-height:1.35}
+  .issue-group{scroll-margin-top:185px;margin:12px 0 16px}
+  .issue-group-heading{font-size:16px;padding:8px 10px}
+  .issue-item{padding:11px 12px}
+  .issue-line{font-size:15px;gap:7px}
+  .issue-line .issue-id{font-size:13px}
+  .issue-description{font-size:14px}
+}
+@media print{
+  .issue-anchor-wrap{display:none!important}
+  .issue-sticky{position:static;background:white;backdrop-filter:none;border:0;padding:0;margin:0 0 6px}
+  .issue-sticky .toolbar{display:none!important}
+  .issue-number-note{font-size:9pt;margin:0 0 7px}
+  .issue-group{margin:7px 0 9px;scroll-margin-top:0}
+  .issue-group-heading{font-size:10pt;padding:5px 7px;background:#e9f0f4}
+  .issue-items{border-radius:0 0 5px 5px}
+  .issue-item{padding:5px 7px}
+  .issue-line{font-size:9pt;min-height:0;gap:6px}
+  .issue-line .issue-id{font-size:8pt;padding:1px 4px}
+  .issue-description{font-size:8pt;line-height:1.25;margin-top:2px}
+}
+
+  
+/* Accordion behavior for construction groups. */
+.issue-group-heading{width:100%;display:flex;align-items:center;justify-content:space-between;gap:12px;text-align:left;border:0;font-family:inherit;font-weight:850;line-height:1.2;cursor:pointer}
+.issue-toggle-arrow{flex:0 0 auto;font:750 22px/1 Arial,Helvetica,sans-serif;color:#236d8a}
+.issue-items[hidden]{display:none!important}
+@media print{.issue-items[hidden]{display:block!important}.issue-toggle-arrow{display:none!important}}
+
+  
+/* Apartment number shortcuts. */
+.apartment-anchor-wrap{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 15px}
+.apartment-jump{display:inline-flex;align-items:center;justify-content:center;min-width:46px;padding:8px 11px;border:1px solid #c8d8e1;border-radius:10px;background:#fff;color:#174b6c;text-decoration:none;font-size:14px;font-weight:850;box-shadow:0 2px 7px rgba(20,43,61,.05)}
+.apartment-jump:hover,.apartment-jump:focus{background:#e7f1f5;border-color:#85aabd}
+.apartment-card{scroll-margin-top:106px}
+@media(max-width:720px){.apartment-anchor-wrap{gap:6px;margin-bottom:11px}.apartment-jump{min-width:42px;padding:7px 9px;font-size:13px}.apartment-card{scroll-margin-top:96px}}
+@media print{.apartment-anchor-wrap{display:none!important}}
+
+  </style>
 </head>
 <body>
   <header class="topbar">
@@ -56,11 +116,7 @@ main{max-width:1180px;margin:0 auto;padding:18px}.tab-panel{min-height:70vh}.hid
 
   <main>
     <section id="apartments" class="tab-panel">
-      <div class="hero">
-        <p class="kicker">Маршрут осмотра</p>
-        <h1>Квартиры и помещения</h1>
-        <p>Квартиры идут по возрастанию номера. В карточке указаны номера помещений и схема нужной планировки.</p>
-      </div>
+      <div id="apartment-anchor-wrap" class="apartment-anchor-wrap" aria-label="Переход к квартире"></div>
 
       <div class="message-card">
         <h2>Как начать и закончить осмотр</h2>
@@ -105,13 +161,11 @@ main{max-width:1180px;margin:0 auto;padding:18px}.tab-panel{min-height:70vh}.hid
     </section>
 
     <section id="violations" class="tab-panel hidden">
-      <div class="hero">
-        <p class="kicker">Новый акт · номера для фото</p>
-        <h1>Карта нарушений</h1>
-        <p>Найдите обследуемый элемент. Сверьте возможную формулировку и перепишите номер из среднего столбца под фотографией.</p>
+      <div id="issue-anchor-wrap" class="issue-anchor-wrap" aria-label="Переход к конструкции"></div>
+      <div class="issue-sticky">
+        <div class="toolbar"><input id="issue-search" class="search" type="search" placeholder="Поиск по конструкции, номеру или формулировке" aria-label="Поиск нарушения"><span id="issue-count" class="count"></span></div>
+        <p class="issue-number-note">Составные номера сохраняйте с точкой например: 40.1. Запятые не ставить!</p>
       </div>
-      <div class="issue-intro"><strong>Для подписи под фото используйте номер из столбца «№ п/п».</strong> Составные номера сохраняйте с точкой: например, 40.1. На странице оставлены только три запрошенных столбца.</div>
-      <div class="toolbar"><input id="issue-search" class="search" type="search" placeholder="Поиск по элементу, номеру или формулировке" aria-label="Поиск нарушения"><span id="issue-count" class="count"></span></div>
       <div id="issue-groups"></div>
       <div id="issue-empty" class="empty-state hidden">Совпадений нет.</div>
     </section>
@@ -128,13 +182,14 @@ main{max-width:1180px;margin:0 auto;padding:18px}.tab-panel{min-height:70vh}.hid
       const holder = document.getElementById('apartment-list');
       const term = query.trim().toLowerCase();
       const visible = apartments.filter(a => !term || String(a.number).includes(term));
+      document.getElementById('apartment-anchor-wrap').innerHTML = visible.map(a => `<a class="apartment-jump" href="#apartment-${a.number}">${a.number}</a>`).join('');
       holder.innerHTML = visible.map(a => {
         const rooms = a.rooms.map(n => `<span class="room-chip">${html(n)}</span>`).join('');
         const flood = a.flooded ? `<span class="status flood">Затопило · не осматриваем</span>` : '';
         const dup = a.duplicateRows?.length ? `<span class="status duplicate">Дубль отмечен</span>` : '';
         const floodNote = a.flooded ? `<p class="apt-note flood">Затопило. Пока не осматриваем.</p>` : '';
         const dupNote = a.duplicateRows?.length ? `<p class="apt-note duplicate">Осмотр по списку №14. Запись №20 — дубль. Повторно не осматривать.</p>` : '';
-        return `<article class="apartment-card ${a.flooded?'flooded':''} ${a.duplicateRows?.length?'duplicate':''}" data-apartment="${a.number}">
+        return `<article id="apartment-${a.number}" class="apartment-card ${a.flooded?'flooded':''} ${a.duplicateRows?.length?'duplicate':''}" data-apartment="${a.number}">
           <div class="apt-details">
             <div class="apt-meta"><div class="apt-number">Квартира ${a.number}</div>${flood}${dup}</div>
             <div class="room-label">Номера помещений</div><div class="room-list">${rooms}</div>
@@ -148,21 +203,32 @@ main{max-width:1180px;margin:0 auto;padding:18px}.tab-panel{min-height:70vh}.hid
     }
 
     const categories = [...new Set(issues.map(i => i.category))];
+    const categoryLabel = category => category === 'Потолк жб' ? 'Потолок жб' : category;
+    function matchesIssue(issue, term) {
+      return !term || `${categoryLabel(issue.category)} ${issue.number} ${issue.description}`.toLowerCase().includes(term);
+    }
+    function renderIssueAnchors(term='') {
+      const holder = document.getElementById('issue-anchor-wrap');
+      holder.innerHTML = categories.map((category, index) => {
+        if (!issues.some(issue => issue.category === category && matchesIssue(issue, term))) return '';
+        return `<a class="issue-jump" href="#issue-group-${index}">${html(categoryLabel(category))}</a>`;
+      }).join('');
+    }
     function renderIssues(query='') {
       const holder = document.getElementById('issue-groups');
       const term = query.trim().toLowerCase();
       let visibleCount = 0;
-      holder.innerHTML = categories.map(category => {
-        const matches = issues.filter(i => i.category === category && (!term || `${i.category} ${i.number} ${i.description}`.toLowerCase().includes(term)));
+      renderIssueAnchors(term);
+      holder.innerHTML = categories.map((category, index) => {
+        const label = categoryLabel(category);
+        const matches = issues.filter(i => i.category === category && matchesIssue(i, term));
         if (!matches.length) return '';
         visibleCount += matches.length;
-        const rows = matches.map(i => `<tr>
-          <td data-label="Наименование обследуемых конструкций, деталей">${html(i.category)}</td>
-          <td data-label="№ п/п"><span class="issue-id">${html(i.number)}</span></td>
-          <td data-label="Возможный вариант замечаний по конструкции или детали в НОВЫЙ АКТ"><span class="issue-description ${i.missing==='true'?'missing-text':''}">${html(i.description)}</span></td>
-        </tr>`).join('');
-        return `<details class="issue-category" open><summary>${html(category)} <span class="category-count">${matches.length} замеч.</span></summary>
-          <table class="issue-table"><thead><tr><th>Наименование обследуемых конструкций, деталей</th><th>№ п/п</th><th>Возможный вариант замечаний по конструкции или детали в НОВЫЙ АКТ</th></tr></thead><tbody>${rows}</tbody></table></details>`;
+        const rows = matches.map(i => `<article class="issue-item">
+          <div class="issue-line"><span class="issue-name">${html(label)}</span><span class="issue-id">${html(i.number)}</span></div>
+          <div class="issue-description ${i.missing==='true'?'missing-text':''}">${html(i.description)}</div>
+        </article>`).join('');
+        return `<section class="issue-group" id="issue-group-${index}"><button class="issue-group-heading" type="button" aria-expanded="true" aria-controls="issue-items-${index}"><span>${html(label)}</span><span class="issue-toggle-arrow" aria-hidden="true">↑</span></button><div class="issue-items" id="issue-items-${index}">${rows}</div></section>`;
       }).join('');
       document.getElementById('issue-count').textContent = `Показано ${visibleCount} из ${issues.length}`;
       document.getElementById('issue-empty').classList.toggle('hidden', visibleCount !== 0);
@@ -170,14 +236,33 @@ main{max-width:1180px;margin:0 auto;padding:18px}.tab-panel{min-height:70vh}.hid
 
     renderApartments();
     renderIssues();
+    document.getElementById('issue-groups').addEventListener('click', event => {
+      const toggle = event.target.closest('.issue-group-heading');
+      if (!toggle) return;
+      const expanded = toggle.getAttribute('aria-expanded') === 'true';
+      toggle.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      document.getElementById(toggle.getAttribute('aria-controls')).hidden = expanded;
+      toggle.querySelector('.issue-toggle-arrow').textContent = expanded ? '↓' : '↑';
+    });
+    document.getElementById('issue-anchor-wrap').addEventListener('click', event => {
+      const anchor = event.target.closest('.issue-jump');
+      if (!anchor) return;
+      const target = document.querySelector(anchor.getAttribute('href'));
+      const toggle = target?.querySelector('.issue-group-heading');
+      if (toggle && toggle.getAttribute('aria-expanded') !== 'true') {
+        toggle.setAttribute('aria-expanded', 'true');
+        document.getElementById(toggle.getAttribute('aria-controls')).hidden = false;
+        toggle.querySelector('.issue-toggle-arrow').textContent = '↑';
+      }
+    });
     document.getElementById('apt-search').addEventListener('input', e => renderApartments(e.target.value));
     document.getElementById('issue-search').addEventListener('input', e => renderIssues(e.target.value));
     document.querySelectorAll('.tab-button').forEach(button => button.addEventListener('click', () => {
       document.querySelectorAll('.tab-button').forEach(b => { const active = b === button; b.classList.toggle('active', active); b.setAttribute('aria-selected', active ? 'true' : 'false'); });
       document.querySelectorAll('.tab-panel').forEach(panel => panel.classList.toggle('hidden', panel.id !== button.dataset.tab));
-      window.scrollTo({top:0,behavior:'smooth'});
+      window.scrollTo({top:0,behavior:'auto'});
     }));
-    document.querySelector('.back-top').addEventListener('click', () => window.scrollTo({top:0,behavior:'smooth'}));
+    document.querySelector('.back-top').addEventListener('click', () => window.scrollTo({top:0,behavior:'auto'}));
     window.addEventListener('beforeprint', () => { document.getElementById('apt-search').value=''; document.getElementById('issue-search').value=''; renderApartments(); renderIssues(); });
   </script>
 </body>
