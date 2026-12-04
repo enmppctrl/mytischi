@@ -382,7 +382,7 @@ main{max-width:1180px;margin:0 auto;padding:18px}.tab-panel{min-height:70vh}.hid
     async function copyIssue(number) {
       const issue = issues.find(item => String(item.number) === String(number));
       if (!issue) return;
-      const text = categoryLabel(issue.category) + ' ' + issue.number + '\n' + issue.description.trim() + ' (' + (issue.norm || 'Нормативное основание в таблице не указано') + ')';
+      const text = issue.description.trim() + ' (' + (issue.norm || 'Нормативное основание в таблице не указано') + ')';
       try {
         if (navigator.clipboard && navigator.clipboard.writeText) {
           await navigator.clipboard.writeText(text);
